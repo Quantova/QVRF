@@ -37,3 +37,7 @@ This work is published early so the wider community can study it and try to brea
 ## Dependency and license
 
 The hash primitives arrive from the crypto crate qtv-crypto at a pinned revision, and the zero knowledge proving engine from q-prover at a pinned revision. Dual licensed under Apache 2.0 and MIT.
+
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
